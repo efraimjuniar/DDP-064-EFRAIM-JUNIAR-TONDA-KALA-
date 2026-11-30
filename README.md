@@ -1,6 +1,6 @@
 # SIPLAB — Sistem Inventaris Perangkat Laboratorium
 
-Program Inventaris Perangkat Laboratorium — Mini Project Praktikum Dasar-Dasar Pemrograman (DDP)
+Program Inventaris Perangkat Laboratorium — UAS Dasar Pemrograman
 
 **Nama:** Efraim Juniar Tonda Kala'  
 **NIM:** 2609116064  
@@ -66,12 +66,12 @@ Pengguna memasukkan nama atau kode perangkat. Program memeriksa data satu per sa
 ### 3.5 Mengurutkan Data
 
 SIPLAB menyediakan dua pilihan pengurutan:
-- Bubble Sort untuk mengurutkan harga dari yang termurah.
 
+- Bubble Sort untuk mengurutkan harga dari yang termurah.
 <img width="553" height="334" alt="image" src="https://github.com/user-attachments/assets/4c397a3f-eaec-484c-b9c8-530b6e561e64" />
 
-- Selection Sort untuk mengurutkan nama perangkat dari A sampai Z.
 
+- Selection Sort untuk mengurutkan nama perangkat dari A sampai Z.
 <img width="551" height="334" alt="image" src="https://github.com/user-attachments/assets/0fea4a6e-0e26-42bc-80bb-d28004555fc4" />
 
 
@@ -225,7 +225,3 @@ python3 siplab.py
 - Jumlah unit perangkat dibatasi dari 1 sampai 255.
 - Tahun pembelian dibatasi dari 2000 sampai 2026.
 - Tarif penyusutan menggunakan nilai tetap sebesar 20% per tahun.
-
----
-
-**Catatan:** SIPLAB dibuat sebagai implementasi materi praktikum Dasar-Dasar Pemrograman menggunakan studi kasus pengelolaan inventaris perangkat laboratorium.
