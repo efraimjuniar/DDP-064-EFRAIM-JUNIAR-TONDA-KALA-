@@ -43,98 +43,67 @@ Bagian ini berisi dokumentasi tampilan program saat dijalankan. Gambar yang dima
 
 Menu utama menampilkan seluruh pilihan fitur SIPLAB. Pengguna memasukkan angka sesuai menu yang ingin dijalankan.
 
-**Masukkan screenshot:**
-- Tampilan menu utama setelah program dijalankan.
-
-`[Screenshot 1 — Menu Utama]`
+<img width="303" height="193" alt="image" src="https://github.com/user-attachments/assets/037112db-087d-4f44-802b-692bb6b8f2e7" />
 
 ### 3.2 Menampilkan Data Inventaris
 
 Menu ini menampilkan daftar perangkat beserta kode, nama, kategori, laboratorium, harga, tahun pembelian, jumlah unit, dan status perangkat.
 
-**Masukkan screenshot:**
-- Output menu 1 yang menampilkan empat data inventaris awal.
-
-`[Screenshot 2 — Output Tampilkan Inventaris]`
+<img width="643" height="177" alt="image" src="https://github.com/user-attachments/assets/3d4c4b65-5e15-4c02-baf7-490c04838bdc" />
 
 ### 3.3 Menambahkan Perangkat
 
 Pengguna mengisi informasi perangkat baru. Setelah semua input valid, program membuat kode perangkat secara otomatis dan menampilkan pesan bahwa data berhasil ditambahkan.
 
-**Masukkan screenshot:**
-- Proses pengisian data perangkat baru hingga muncul pesan berhasil ditambahkan.
-- Jika memungkinkan, sertakan output menu 1 setelah penambahan untuk membuktikan data baru masuk ke inventaris.
-
-`[Screenshot 3 — Output Tambah Perangkat]`
+<img width="269" height="391" alt="image" src="https://github.com/user-attachments/assets/bd9ca3d4-5caf-42f7-bd2c-f0b40e48a3dd" />
 
 ### 3.4 Mencari Perangkat
 
 Pengguna memasukkan nama atau kode perangkat. Program memeriksa data satu per satu menggunakan Linear Search. Jika data ditemukan, program menampilkan data perangkat dan jumlah perbandingan.
 
-**Masukkan screenshot:**
-- Contoh pencarian yang berhasil, misalnya mencari `PC-001` atau `Monitor LG`.
-
-`[Screenshot 4 — Output Pencarian Perangkat]`
+<img width="557" height="303" alt="image" src="https://github.com/user-attachments/assets/b5cf11fb-2740-471b-a3cc-8b6a927a29d4" />
 
 ### 3.5 Mengurutkan Data
 
 SIPLAB menyediakan dua pilihan pengurutan:
 - Bubble Sort untuk mengurutkan harga dari yang termurah.
+
+<img width="553" height="334" alt="image" src="https://github.com/user-attachments/assets/4c397a3f-eaec-484c-b9c8-530b6e561e64" />
+
 - Selection Sort untuk mengurutkan nama perangkat dari A sampai Z.
 
-**Masukkan screenshot:**
-- Output menu 4 setelah data diurutkan berdasarkan harga.
-- Output menu 5 setelah data diurutkan berdasarkan nama.
+<img width="551" height="334" alt="image" src="https://github.com/user-attachments/assets/0fea4a6e-0e26-42bc-80bb-d28004555fc4" />
 
-`[Screenshot 5 — Output Bubble Sort]`
-
-`[Screenshot 6 — Output Selection Sort]`
 
 ### 3.6 Mengubah Status Perangkat
 
 Pengguna memasukkan kode perangkat, kemudian memilih status yang ingin diterapkan: dipinjam, dikembalikan, atau rusak. Program memproses perubahan menggunakan operasi bitwise.
 
-**Masukkan screenshot:**
-- Contoh proses mengubah status salah satu perangkat sampai muncul pesan hasil pembaruan.
-- Jika memungkinkan, sertakan tampilan inventaris setelah perubahan agar status terbarunya terlihat.
-
-`[Screenshot 7 — Output Ubah Status Perangkat]`
+<img width="397" height="417" alt="image" src="https://github.com/user-attachments/assets/8e223734-6c88-4424-b6cd-92e55b2bac62" />
 
 ### 3.7 Menghitung Nilai Buku
 
 Program menghitung nilai buku setiap perangkat menggunakan metode penyusutan saldo menurun dengan tarif 20% per tahun. Perhitungan dilakukan melalui function rekursif, kemudian hasil setiap perangkat dan total nilai buku ditampilkan.
 
-**Masukkan screenshot:**
-- Output menu 7 yang menampilkan nilai buku setiap perangkat dan total nilai buku.
-
-`[Screenshot 8 — Output Nilai Buku]`
+<img width="280" height="301" alt="image" src="https://github.com/user-attachments/assets/3a143817-40cd-47c9-9465-88e498da884c" />
 
 ### 3.8 Menampilkan Stok per Laboratorium
 
 Menu ini menampilkan jumlah perangkat berdasarkan laboratorium dan kategori. Penghitungan dilakukan menggunakan matriks 2 dimensi.
 
-**Masukkan screenshot:**
-- Output menu 8 yang menampilkan tabel stok per laboratorium.
-
-`[Screenshot 9 — Output Stok per Lab]`
+<img width="396" height="265" alt="image" src="https://github.com/user-attachments/assets/bffc2711-18d6-4514-8f91-22b17d7645e0" />
 
 ### 3.9 Debug dan Variabel Dinamis
 
 Menu ini mengubah kondisi mode debug dan menampilkan contoh perubahan tipe data variabel `x`, dari bilangan bulat menjadi string.
 
-**Masukkan screenshot:**
-- Output menu 9 yang menunjukkan status mode debug serta tipe data `x` sebelum dan sesudah nilainya diubah.
-
-`[Screenshot 10 — Output Debug dan Variabel Dinamis]`
+<img width="267" height="229" alt="image" src="https://github.com/user-attachments/assets/41389924-c67d-4798-b46e-9252f4eff75f" />
 
 ### 3.10 Keluar dari Program
 
 Jika pengguna memilih menu 0, program menampilkan pesan terima kasih dan menghentikan perulangan menu.
 
-**Masukkan screenshot:**
-- Output saat pengguna memilih menu 0.
-
-`[Screenshot 11 — Output Keluar Program]`
+<img width="256" height="187" alt="image" src="https://github.com/user-attachments/assets/50687df0-f4cf-4988-a0e9-3a7840f93e26" />
 
 ## 4. Struktur Program
 
